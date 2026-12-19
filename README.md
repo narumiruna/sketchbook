@@ -32,7 +32,7 @@ Install from GitHub, then restart Pi or run `/reload`:
 pi install https://github.com/narumiruna/sketchbook
 ```
 
-Git installation requires Node.js 26.0.0 or later, Git, `tar`, and access to npm and GitHub. Pi uses npm to build the extension, Viewer, and skill on install and when `pi update https://github.com/narumiruna/sketchbook` changes the installed commit. Review the package before installing and the project declarations before granting Pi project trust.
+Git installation requires Node.js 26.15.1 or later, Git, `tar`, and access to npm and GitHub. Pi uses npm to build the extension, Viewer, and skill on install and when `pi update https://github.com/narumiruna/sketchbook` changes the installed commit. Review the package before installing and the project declarations before granting Pi project trust.
 
 For local development, run these commands from a checkout with the same build prerequisites:
 
@@ -50,7 +50,7 @@ See [compatibility evidence](docs/compatibility.md) for testing against Pi 1.6.0
 
 ### Claude Code and Codex plugins
 
-Build and install the tarball from this checkout to keep the skill and MCP server on the same version. Use Node.js 26.0.0 or later and run the following in the repository root:
+Build and install the tarball from this checkout to keep the skill and MCP server on the same version. Use Node.js 26.15.1 or later and run the following in the repository root:
 
 ```sh
 npm ci
@@ -78,7 +78,7 @@ If you already configured the standalone MCP server, remove that entry to avoid 
 
 The standalone server works with stdio MCP clients such as Claude Desktop and Cursor. It provides tools without Pi, slash commands, or automatic skill loading. For authoring guidance, see the [skill](skills/sketchbook/SKILL.md) and [document format](skills/sketchbook/references/document-format.md).
 
-Build from a source checkout to use the tools and document formats described here. You need Node.js 26.0.0 or later, `tar`, and access to npm and GitHub. Run these commands from the repository root:
+Build from a source checkout to use the tools and document formats described here. You need Node.js 26.15.1 or later, `tar`, and access to npm and GitHub. Run these commands from the repository root:
 
 ```sh
 npm ci
@@ -227,7 +227,7 @@ Install the resulting tarball or point your MCP client at the recovery checkout'
 
 Source builds, including Git installation, use `tar` and network access to download and verify the pinned Diagram Design archive. The build bundles the guide, templates, exporter, and notices. The prebuilt npm package does not download that archive.
 
-From the repository root, use Node.js 26.0.0 or later:
+From the repository root, use Node.js 26.15.1 or later:
 
 ```sh
 npm ci

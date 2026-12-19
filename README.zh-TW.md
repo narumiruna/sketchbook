@@ -32,7 +32,7 @@ just demo
 pi install https://github.com/narumiruna/sketchbook
 ```
 
-透過 Git 安裝需要 Node.js 26.0.0 以上版本、Git、`tar`，且必須能連線到 npm 和 GitHub。Pi 在安裝時會用 npm 建置擴充功能、Viewer 和 skill；使用 `pi update https://github.com/narumiruna/sketchbook` 更新到不同的 commit 時，也會重新建置。安裝前請先檢視套件；在 Pi 中信任專案前，也請檢視專案設定。
+透過 Git 安裝需要 Node.js 26.15.1 以上版本、Git、`tar`，且必須能連線到 npm 和 GitHub。Pi 在安裝時會用 npm 建置擴充功能、Viewer 和 skill；使用 `pi update https://github.com/narumiruna/sketchbook` 更新到不同的 commit 時，也會重新建置。安裝前請先檢視套件；在 Pi 中信任專案前，也請檢視專案設定。
 
 若要從本機開發工作副本安裝，請先準備相同的建置環境，再執行：
 
@@ -50,7 +50,7 @@ Sketchbook 使用 Pi 1.6.0 測試，詳見[相容性驗證紀錄](docs/compatibi
 
 ### Claude Code 和 Codex 外掛
 
-從這份工作副本建置並安裝壓縮套件，讓 skill 和 MCP 伺服器使用同一版本。請使用 Node.js 26.0.0 以上版本，在儲存庫根目錄執行：
+從這份工作副本建置並安裝壓縮套件，讓 skill 和 MCP 伺服器使用同一版本。請使用 Node.js 26.15.1 以上版本，在儲存庫根目錄執行：
 
 ```sh
 npm ci
@@ -78,7 +78,7 @@ codex plugin add sketchbook@narumi-sketchbook
 
 獨立伺服器可搭配 Claude Desktop、Cursor 等支援 stdio 的 MCP 用戶端使用。它不需要 Pi，只提供工具，不提供斜線指令，也不會自動載入 skill。撰寫文件時，可參考 [skill](skills/sketchbook/SKILL.md) 和[文件格式](skills/sketchbook/references/document-format.md)。
 
-若要使用本文所述的工具和文件格式，請從原始碼工作副本建置。你需要 Node.js 26.0.0 以上版本及 `tar`，並且要能連線到 npm 和 GitHub。在儲存庫根目錄執行：
+若要使用本文所述的工具和文件格式，請從原始碼工作副本建置。你需要 Node.js 26.15.1 以上版本及 `tar`，並且要能連線到 npm 和 GitHub。在儲存庫根目錄執行：
 
 ```sh
 npm ci
@@ -227,7 +227,7 @@ npm pack
 
 從原始碼建置（包括 Git 安裝）需使用 `tar` 和網路，才能下載並驗證固定版本的 Diagram Design 壓縮檔。指南、範本、匯出工具和授權聲明都會打包。預先建置的 npm 套件不會下載該壓縮檔。
 
-請用 Node.js 26.0.0 以上版本，在儲存庫根目錄執行：
+請用 Node.js 26.15.1 以上版本，在儲存庫根目錄執行：
 
 ```sh
 npm ci

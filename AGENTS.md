@@ -7,7 +7,7 @@
 
 ## Commands
 
-- Run commands from the repository root with Node.js 26.0.0 or later and install dependencies with `npm ci`.
+- Run commands from the repository root with Node.js 26.15.1 or later and install dependencies with `npm ci`.
 - Run `npm run check` for Biome and TypeScript checks.
 - Use `tar` and network access to the pinned Diagram Design archive for source builds.
 - After `npm ci`, use `prek run biome-check tsc-rs --all-files` to run Biome and type-check `tsconfig.tests.json` without writing changes.
